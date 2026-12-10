@@ -1,0 +1,49 @@
+{
+  "JohnDeere": [
+    "figure_01.png",
+    "figure_02.png",
+    "figure_03.png",
+    "figure_04.png",
+    "figure_05.png",
+    "figure_06.png",
+    "figure_07.png"
+  ],
+  "Ternium": [
+    "R1_replica_fig10.png",
+    "R2_replica_fig12_punto_frio.png",
+    "R3_replica_fig13_punto_caliente.png",
+    "R4_replica_fig15_isotermas.png",
+    "R5_replica_fig16_campos.png",
+    "T1_propiedades_aceros.png",
+    "T2_grafica_principal.png",
+    "T3_mapas_de_color.png",
+    "T4_mapa_radio_tiempo.png",
+    "T5_sensibilidad.png"
+  ],
+  "Transmex_Final": [
+    "figuras_report_comparacion_politicas.pdf",
+    "figuras_report_comparacion_politicas.png",
+    "figuras_report_concentracion_extremos.pdf",
+    "figuras_report_concentracion_extremos.png",
+    "figuras_report_sensibilidad_corta.pdf",
+    "figuras_report_sensibilidad_corta.png",
+    "resultados_transmex_comparacion_alfa.png",
+    "resultados_transmex_evaluacion_red.png",
+    "resultados_transmex_recompensa_fija_evaluacion_red.png",
+    "resultados_transmex_recompensa_fija_sensibilidad.png",
+    "resultados_transmex_sensibilidad.png"
+  ],
+  "Transmex_Individual": [
+    "comparacion_millas_vacias.png",
+    "comparacion_servicio.png",
+    "millas_vacias_por_orden.png"
+  ],
+  "Vitro": [
+    "Vitro_speos_system_layout.png",
+    "Vitro_zemax_3D_layout.png"
+  ],
+  "WavePackets": [
+    "hartman.png",
+    "transmission.png"
+  ]
+}
